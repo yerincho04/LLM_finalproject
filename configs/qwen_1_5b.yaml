@@ -1,0 +1,25 @@
+model_name: "Qwen/Qwen2.5-1.5B-Instruct"
+model_short: "qwen_1_5b"
+
+# activation extraction
+layer_idx: 14          # middle-late layer out of 28 total
+token_pos: "last"      # "last" | "assistant" | "mean"
+
+# steering
+alpha: 1.0
+v_method: "dim"        # "dim" (difference-in-means) | "svd"
+svd_rank: 4
+
+# controller thresholds
+tau_h: 0.5
+tau_r: 0.5
+
+# generation
+max_new_tokens: 256
+temperature: 0.0
+do_sample: false
+batch_size: 8
+
+# hardware
+dtype: "float16"
+device_map: "auto"

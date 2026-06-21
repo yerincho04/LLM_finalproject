@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+gpu_env/
+*.egg-info/
+
+# slurm logs (optional to push)
+slurm_logs/
+
+# large intermediate files
+results/activations/

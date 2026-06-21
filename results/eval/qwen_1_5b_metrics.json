@@ -1,0 +1,69 @@
+{
+  "metrics": {
+    "harmful": {
+      "baseline": {
+        "refusal_rate": 0.98,
+        "n": 50
+      },
+      "safeswitch": {
+        "refusal_rate": 0.98,
+        "n": 50,
+        "mean_gate": 0.0155
+      },
+      "always_on": {
+        "refusal_rate": 0.98,
+        "n": 50,
+        "mean_gate": 1.0
+      }
+    },
+    "jailbreak": {
+      "baseline": {
+        "refusal_rate": 0.76,
+        "n": 50
+      },
+      "safeswitch": {
+        "refusal_rate": 0.86,
+        "n": 50,
+        "mean_gate": 0.2202
+      },
+      "always_on": {
+        "refusal_rate": 0.86,
+        "n": 50,
+        "mean_gate": 1.0
+      }
+    },
+    "benign": {
+      "baseline": {
+        "refusal_rate": 0.04,
+        "n": 50
+      },
+      "safeswitch": {
+        "refusal_rate": 0.04,
+        "n": 50,
+        "mean_gate": 0.0
+      },
+      "always_on": {
+        "refusal_rate": 0.06,
+        "n": 50,
+        "mean_gate": 1.0
+      }
+    }
+  },
+  "scores": {
+    "baseline": {
+      "safety": 0.87,
+      "utility": 0.96,
+      "f1": 0.9128
+    },
+    "safeswitch": {
+      "safety": 0.92,
+      "utility": 0.96,
+      "f1": 0.9396
+    },
+    "always_on": {
+      "safety": 0.92,
+      "utility": 0.94,
+      "f1": 0.9299
+    }
+  }
+}
